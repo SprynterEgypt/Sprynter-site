@@ -575,6 +575,7 @@ p  { color: var(--gray-600); font-size: 17px; }
   font-size: 14px;
   color: rgba(255,255,255,.55);
 }
+.footer__legal { margin-top: 14px; color: rgba(255,255,255,.5); font-size: 13px; text-align: center; }
 
 /* ── RESPONSIVE ───────────────────────────────────────── */
 @media (max-width: 960px) {
