@@ -612,3 +612,12 @@ p  { color: var(--gray-600); font-size: 17px; }
   .footer__bottom { flex-direction: column; gap: 8px; text-align: center; }
   .markets__row { gap: 32px; }
 }
+
+/* ── LEGAL PAGES ──────────────────────────────────────── */
+.legal { max-width: 760px; }
+.legal h3 { margin: 40px 0 12px; }
+.legal h3:first-child { margin-top: 0; }
+.legal p, .legal li { line-height: 1.7; }
+.legal ul { margin: 0 0 16px 20px; list-style: disc; }
+.legal li { margin-bottom: 8px; }
+.legal a { text-decoration: underline; }
